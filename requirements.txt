@@ -7,3 +7,4 @@ openai
 streamlit-chat
 scikit-learn
 requests
+python-dotenv

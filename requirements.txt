@@ -1,0 +1,8 @@
+streamlit
+pandas
+numpy
+joblib
+openai
+streamlit-chat
+scikit-learn
+requests
